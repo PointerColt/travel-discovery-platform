@@ -4,6 +4,7 @@
     --gold-500: #C8933F;
     --sand-200: #E8DCC8;
     --ivory-50: #F8F7F2;
+    --ink-950: #0A1624;
 
 
     --color-bg: var(--ivory-50);
@@ -11,6 +12,16 @@
     --color-text: var(--navy-900);
     --color-accent: var(--gold-500);
     --color-on-dark: var(--ivory-50);
+    --color-ink: var(--ink-950);
+
+
+    --overlay-hero: linear-gradient(
+    to bottom,
+    rgb(10 22 36 / 0.55),
+    rgb(10 22 36 / 0.15) 60%,
+    rgb(10 22 36 / 0.7)
+    );
+
 
     --font-body: "Inter", system-ui, sans-serif;
     --font-display: "Playfair Display", Georgia, serif;
