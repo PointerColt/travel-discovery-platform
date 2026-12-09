@@ -1,9 +1,15 @@
 body {
-    font-family: "Inter", sans-serif;
-    background-color: var(--ivory-50);
-    height: 100%;
+  font-family: var(--font-body);
+  background-color: var(--ivory-50);
+  color: var(--color-text);
 }
 
-h1, h2 {
-    font-family: "playfair Display", serif;
+h1,
+h2 {
+  font-family: var(--font-display);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
 }
