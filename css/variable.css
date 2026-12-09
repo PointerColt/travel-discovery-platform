@@ -1,47 +1,47 @@
 :root {
-    /* raw color palette */
-    --navy-900: #102A43;
-    --gold-500: #C8933F;
-    --sand-200: #E8DCC8;
-    --ivory-50: #F8F7F2;
-    --ink-950: #0A1624;
+  /* raw color palette */
+  --navy-900: #102a43;
+  --gold-500: #c8933f;
+  --sand-200: #e8dcc8;
+  --ivory-50: #f8f7f2;
+  --ink-950: #0a1624;
 
+  --color-bg: var(--ivory-50);
+  --color-surface: var(--sand-200);
+  --color-text: var(--navy-900);
+  --color-accent: var(--gold-500);
+  --color-on-dark: var(--ivory-50);
+  --color-ink: var(--ink-950);
+  --color-nav: #8c8c8c;
 
-    --color-bg: var(--ivory-50);
-    --color-surface: var(--sand-200);
-    --color-text: var(--navy-900);
-    --color-accent: var(--gold-500);
-    --color-on-dark: var(--ivory-50);
-    --color-ink: var(--ink-950);
-
-
-    --overlay-hero: linear-gradient(
+  --overlay-hero: linear-gradient(
     to bottom,
     rgb(10 22 36 / 0.55),
     rgb(10 22 36 / 0.15) 60%,
     rgb(10 22 36 / 0.7)
-    );
+  );
 
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-display: "Playfair Display", Georgia, serif;
+  --step-0: 1rem;
+  --step-1: 1.25rem;
+  --step-2: clamp(1.56rem, 1.4rem + 0.8vw, 1.95rem);
+  --step-3: clamp(1.95rem, 1.6rem + 1.6vw, 2.44rem);
+  --step-4: clamp(2.44rem, 1.8rem + 3vw, 3.81rem);
 
-    --font-body: "Inter", system-ui, sans-serif;
-    --font-display: "Playfair Display", Georgia, serif;
-    --step-0: 1rem;
-    --step-1: 1.25rem;
-    --step-2: clamp(1.56rem, 1.4rem + 0.8vw, 1.95rem);
-    --step-3: clamp(1.95rem, 1.6rem + 1.6vw, 2.44rem);
-    --step-4: clamp(2.44rem, 1.8rem + 3vw, 3.81rem);
-   
+  --space-1: 0.25rem; /* 4px */
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-20: 5rem;
 
-    --space-1: 0.25rem;
-    --space-2: 0.5rem;
-    --space-3: 0.75rem;
-    --space-4: 1rem;
-    --space-6: 1.5rem;
-    --space-8: 2rem;
-    --space-12: 3rem;
-    --space-20: 5rem;
+  --radius-md: 0.75rem;
+  --radius-full: 999px;
+  --container: 80rem;
 
-    --radius-md: 0.75rem;
-    --radius-full: 999px;
-    --container: 80rem;
+  --nav-height: 5rem;
+  --logo-height: 2rem;
 }

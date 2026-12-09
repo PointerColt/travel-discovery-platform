@@ -1,16 +1,91 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Travel Discovery</title>
 
-    <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Tempore animi nostrum voluptates, voluptatem, repudiandae fugiat odio delectus, recusandae earum nihil ab velit assumenda reiciendis accusantium iure consequuntur eos in libero.</p>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navigation-bar">
+        <a class="navbar-logo" href="index.html">
+          <img
+            src="assets/logo/vascovista-logo-light.svg"
+            alt="Vasco Vista, home"
+            width="150"
+            height="42"
+          />
+        </a>
 
-    <h1>the one </h1>
-    <h2>the second</h2>
-</body>
+        <ul class="navbar-links">
+          <li>
+            <a class="navbar-links" href="index.html" aria-current="page"
+              >Home</a
+            >
+          </li>
+          <li>
+            <a class="navbar-links" href="international.html">International</a>
+          </li>
+          <li>
+            <a class="navbar-links" href="india.html">India</a>
+          </li>
+          <li>
+            <a class="navbar-links" href="about.html">About us</a>
+          </li>
+          <li>
+            <a class="navbar-links" href="contact.html">Contact</a>
+          </li>
+        </ul>
+
+        <div class="navbar-action">
+          <a href="login.html" class="navbar-login">Log in</a>
+          <a href="signup.html" class="navbar-signup">Sign up</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <picture class="hero-media">
+          <source
+            srcset="
+              assets/images/hero-section-2560.avif 2560w,
+              assets/images/hero-section-1920.avif 1920w
+            "
+            type="image/avif"
+            sizes="100vw"
+          />
+          <source
+            type="image/webp"
+            srcset="
+              assets/images/hero-section-1920.webp 1920w,
+              assets/images/hero-section-2560.webp 2560w
+            "
+            sizes="100vw"
+          />
+          <img
+            src="assets/images/hero-section-1920.webp"
+            alt=""
+            width="2560"
+            height="1150"
+            fetchpriority="high"
+            sizes="100vw"
+          />
+        </picture>
+
+        <div class="hero-content">
+          <h1 class="hero-heading">The World Awaits Go Find It</h1>
+
+          <p>
+            rom iconic cities to hidden gems, explore the best destinations
+            across the globe. Your next adventure is just a click away.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer></footer>
+  </body>
 </html>
