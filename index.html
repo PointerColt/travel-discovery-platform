@@ -93,7 +93,59 @@
           </p>
         </div>
 
-        <div class="hero-search">fjdhfd</div>
+        <div class="hero-search container">
+          <form action="search.html" class="search" role="search">
+            <fieldset class="search__type">
+              <legend class="screen-reader-only">
+                Search type (tour or treck)
+              </legend>
+
+              <label>
+                <input type="radio" name="type" value="tours" checked />
+                <span>Tours</span>
+              </label>
+
+              <label>
+                <input type="radio" name="type" value="treck" />
+                <span>Treck</span>
+              </label>
+            </fieldset>
+
+            <div class="search__bar">
+              <label class="search__field">
+                <span class="search__label">Destination</span>
+                <select name="destination">
+                  <option value="">Choose destination</option>
+                  <option>paris</option>
+                  <option>italy</option>
+                  <option>thailand</option>
+                  <option>agra</option>
+                </select>
+              </label>
+
+              <label class="search__field">
+                <span class="search__label">Select dates</span>
+                <input type="date" name="dates" />
+              </label>
+
+              <label class="search__field">
+                <span class="search__label">Add member</span>
+                <input type="number" name="members" />
+              </label>
+
+              <label class="search__field">
+                <span class="search__label">Pick up</span>
+                <input
+                  type="text"
+                  name="pickup"
+                  placeholder="Pick up location"
+                />
+              </label>
+
+              <button class="search__btn" type="submit">Search</button>
+            </div>
+          </form>
+        </div>
       </section>
     </main>
 

@@ -4,3 +4,12 @@
   margin-inline: auto;
   padding-inline: var(--space-6);
 }
+
+.screen-reader-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: hidden;
+  white-space: nowrap;
+}
